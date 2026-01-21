@@ -1,0 +1,236 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #2e3d32, #1e2a22);
+  padding: 1rem;
+  color: #dccb8e;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/*===========================
+====TOP BAR + BACK KNAPP===== 
+=============================*/
+#topBar {
+  margin-bottom: 9rem;
+  display: flex;
+  justify-content: flex-start; /*Till vänster*/
+  align-items: center; /*vertikalt centreread*/
+}
+
+#backButton {
+  background: #7a613f;
+  border: 2px solid #dccb8e;
+  border-radius: 0.3rem;
+  padding: 0.5em 1.1em;
+  font-size: 0.8rem;
+  visibility: hidden;
+}
+
+#backButton:hover {
+  background: #8b7249;
+}
+
+/*=====================
+===== MAIN LAYOUT =====
+======================*/
+main {
+  max-width: 53rem;
+  width: 100%;
+  margin: 0 auto; /*Centrerar*/
+}
+
+/*======================
+ ===== ALLA VIEWS ======
+======================*/
+section {
+  display: none; /*Detta gör att alla sektioner gömms*/
+}
+section.activeView {
+  display: block; /*Den jag satt till activeView syns bara, just nu startView*/
+}
+
+/*=====================
+=====MIXED ELEMENTS ===
+=====================*/
+
+button {
+  font-size: 1.1rem;
+  border-radius: 0.3rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+.controls {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.3rem; /*mellanrum*/
+  flex-direction: column;
+  align-items: center;
+}
+.controls button {
+  background-color: #7a613f;
+  border: 2px solid #dccb8e;
+  border-radius: 0.5rem;
+  padding: 0.75em 1em;
+}
+button,
+.controls button {
+  transition: 0.2s;
+}
+
+button:hover,
+.controls button:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+/*-----------------------------------------------------------------*/
+
+/*=====================
+=====START VIEW======
+=====================*/
+
+/*===== Titeln på quizet =====*/
+#titleText {
+  text-align: center;
+  color: #dccb8e;
+  font-size: 4rem;
+  margin: 4.5rem 0;
+  font-family: "Cinzel", serif;
+  letter-spacing: 0.06em;
+  margin-bottom: 10rem;
+}
+
+#startPlayButton {
+  margin-top: 1.5rem;
+  padding: 1rem 2em;
+  letter-spacing: 0.09rem;
+  width: 17rem;
+}
+
+/*=========================
+=====SELECT QUIZ VIEW======
+=========================*/
+#selectQuizText {
+  text-align: center;
+  font-family: "Cinzel", serif;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  color: #dccb8e;
+}
+#quizList {
+  display: grid;
+  gap: 0.75rem;
+  padding-top: 4rem;
+}
+#quizList button {
+  width: 100%;
+  text-align: left;
+  background-color: #8b7249;
+  border: 2px solid #dccb8e;
+  border-radius: 0.5rem;
+  padding: 0.9em;
+}
+
+section p {
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.85;
+}
+
+/*=========================
+=====PLAY QUIZ VIEW======
+=========================*/
+
+.questionCard {
+  /*arriclar = allt blir i samma stil*/
+  background: rgba(46, 61, 50, 0.06);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  margin-top: 1rem;
+}
+#quizTitle {
+  text-align: center;
+  font-family: "Cinzel", serif;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  color: #dccb8e;
+}
+#answers {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 2.5rem;
+}
+
+#answers button {
+  width: 100%;
+  text-align: left;
+  background-color: #8b7249;
+  border: 2px solid #dccb8e;
+  border-radius: 0.4rem;
+  padding: 0.75em;
+}
+
+#answerFeedback {
+  margin-top: 0.6rem;
+  min-height: 1.25rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.answerCorrect {
+  background-color: rgb(89, 202, 89) !important;
+  color: black;
+}
+
+.answerWrong {
+  background-color: rgb(199, 55, 55) !important;
+  color: black;
+}
+#answers button:disabled {
+  opacity: 0.9;
+  cursor: not-allowed;
+}
+/*=========================
+=======RESULT VIEW========
+=========================*/
+
+#resultView h2 {
+  text-align: center;
+  margin-bottom: 1.5em;
+  font-family: "Cinzel", serif;
+  font-size: 2.5rem;
+}
+#resultView article {
+  padding: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+#resultSummary {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bolder;
+  letter-spacing: 0.02em;
+  margin-bottom: 4rem;
+}
+#resultText {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+#resultDetails {
+  gap: 0.7rem;
+  margin-bottom: 6rem;
+  text-align: center;
+}
+#playAgainButton {
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+}

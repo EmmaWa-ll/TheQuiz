@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js" defer></script>
+  </head>
+  <body>
+    <!--GO BACK BUTTON TOP PAGE-->
+    <header id="topBar">
+      <button id="backButton" type="button">Go Back</button>
+    </header>
+
+    <main>
+      <!--START VIEW-->
+      <section id="startView" class="activeView">
+        <h1 id="titleText">The Quiz</h1>
+
+        <div class="controls">
+          <button id="startPlayButton" type="button">Start Quiz</button>
+        </div>
+      </section>
+
+      <!--SELECT QUIZ VIEW-->
+      <section id="selectQuizView">
+        <h2 id="selectQuizText">Select Quiz</h2>
+        <div id="quizList"></div>
+      </section>
+
+      <!--PLAY QUIZ VIEW-->
+      <section id="playView">
+        <article class="questionCard">
+          <h2 id="quizTitle"></h2>
+          <h3 id="theQuestion"></h3>
+          <div id="answers"></div>
+
+          <div id="answerFeedback"></div>
+
+          <div class="controls">
+            <button id="nextQuestionButton" type="button">Next question</button>
+          </div>
+        </article>
+      </section>
+
+      <!--RESULT VIEW -->
+      <section id="resultView">
+        <h2>Result</h2>
+
+        <article>
+          <p id="resultSummary"></p>
+          <p id="resultText">No matter the score, you did great!</p>
+
+          <div class="controls">
+            <button id="playAgainButton">Play again</button>
+            <button id="backToStartButton">Back to Start</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

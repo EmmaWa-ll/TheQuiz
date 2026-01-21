@@ -1,0 +1,265 @@
+[
+  {
+    "id": 1,
+    "Title": "Who said?",
+    "Questions": [
+      {
+        "Statement": "Who said: \"I have nothing to offer but blood, toil, tears, and sweat\"?",
+        "Answers": [
+          "Theodore Roosevelt",
+          "Winston Churchill",
+          "Linda Amnell",
+          "Franklin D. Roosevelt"
+        ],
+        "CorrectAnswer": 1
+      },
+      {
+        "Statement": "Who said: \"That's one small step for man, one giant leap for mankind\"?",
+        "Answers": [
+          "John Glenn",
+          "Buzz Aldrin",
+          "Neil Armstrong",
+          "Yuri Gagarin"
+        ],
+        "CorrectAnswer": 2
+      },
+      {
+        "Statement": "Who said: \"The only thing we have to fear is fear itself\"?",
+        "Answers": [
+          "Abraham Lincoln",
+          "Franklin D. Roosevelt",
+          "John F. Kennedy",
+          "Harry S. Truman"
+        ],
+        "CorrectAnswer": 1
+      },
+      {
+        "Statement": "Who said: \"Give me liberty, or give me death!\"",
+        "Answers": [
+          "George Washington",
+          "Patrick Henry",
+          "Thomas Jefferson",
+          "Benjamin Franklin"
+        ],
+        "CorrectAnswer": 1
+      },
+      {
+        "Statement": "Who said: \"I think, therefore I am\"?",
+        "Answers": ["René Descartes", "Socrates", "Plato", "Aristotle"],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "Who said: \"The unexamined life is not worth living\"?",
+        "Answers": ["Plato", "Aristotle", "Socrates", "Epicurus"],
+        "CorrectAnswer": 2
+      },
+      {
+        "Statement": "Who said: \"To be, or not to be, that is the question\"?",
+        "Answers": [
+          "Christopher Marlowe",
+          "John Milton",
+          "William Shakespeare",
+          "Ben Jonson"
+        ],
+        "CorrectAnswer": 2
+      },
+      {
+        "Statement": "Who said: \"Imagination is more important than knowledge\"?",
+        "Answers": [
+          "Isaac Newton",
+          "Nikola Tesla",
+          "Albert Einstein",
+          "Stephen Hawking"
+        ],
+        "CorrectAnswer": 2
+      },
+      {
+        "Statement": "Who said: \"I came, I saw, I conquered\"?",
+        "Answers": [
+          "Julius Caesar",
+          "Napoleon Bonaparte",
+          "Alexander the Great",
+          "Augustus Caesar"
+        ],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "Who said: \"Float like a butterfly, sting like a bee\"?",
+        "Answers": [
+          "Mike Tyson",
+          "Muhammad Ali",
+          "Joe Frazier",
+          "George Foreman"
+        ],
+        "CorrectAnswer": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "Title": "Disney & Childhood Movies",
+    "Questions": [
+      {
+        "Statement": "Which character says: \"To infinity and beyond!\"",
+        "Answers": ["Woody", "Buzz Lightyear", "Mr. Potato Head", "Rex"],
+        "CorrectAnswer": 1
+      },
+      {
+        "Statement": "Which princess loses a glass slipper?",
+        "Answers": ["Belle", "Cinderella", "Aurora", "Snow White"],
+        "CorrectAnswer": 1
+      },
+      {
+        "Statement": "In which movie is the song \"Let It Go\" from?",
+        "Answers": ["Frozen", "Moana", "Tangled", "Brave"],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "\"Hakuna Matata\" comes from which movie?",
+        "Answers": ["The Lion King", "Tarzan", "Pocahontas", "Aladdin"],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "Who is the little girl in Monsters, Inc.?",
+        "Answers": ["Boo", "Sally", "Ellie", "Violet"],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "What is the name of the red crab in The Little Mermaid?",
+        "Answers": ["Flounder", "Sebastian", "Scuttle", "Triton"],
+        "CorrectAnswer": 1
+      },
+      {
+        "Statement": "Which movie features the toy cowboy Woody?",
+        "Answers": ["Up", "Cars", "Toy Story", "Finding Nemo"],
+        "CorrectAnswer": 2
+      },
+      {
+        "Statement": "Which Disney princess has a pet tiger named Rajah?",
+        "Answers": ["Jasmine", "Ariel", "Snow White", "Mulan"],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "What is the name of the boy who never grows up?",
+        "Answers": ["Pinocchio", "Peter Pan", "Robin Hood", "Mowgli"],
+        "CorrectAnswer": 1
+      },
+      {
+        "Statement": "Which movie starts with: \"Once upon a dream\"?",
+        "Answers": [
+          "Sleeping Beauty",
+          "Beauty and the Beast",
+          "Cinderella",
+          "Snow White"
+        ],
+        "CorrectAnswer": 0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "Title": "Game Legends Quiz",
+    "Questions": [
+      {
+        "Statement": "\"When you're out there savin' people, ridein' hard and dyin' tryin' — that's honor.\"",
+        "Answers": [
+          "Arthur Morgan — Red Dead Redemption 2",
+          "Dutch van der Linde — Red Dead Redemption 2",
+          "John Marston — Red Dead Redemption",
+          "Hosea Matthews — Red Dead Redemption 2"
+        ],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "\"I'll choose the chaos option every time.\"",
+        "Answers": [
+          "Trevor Philips — GTA V",
+          "Vaas Montenegro — Far Cry 3",
+          "Big Smoke — GTA San Andreas",
+          "CJ — GTA San Andreas"
+        ],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "\"We can't always choose who we save… but we try anyway.\"",
+        "Answers": [
+          "John Marston — Red Dead Redemption",
+          "Arthur Morgan — Red Dead Redemption 2",
+          "Joel — The Last of Us",
+          "Ellie — The Last of Us"
+        ],
+        "CorrectAnswer": 2
+      },
+      {
+        "Statement": "\"The streets may forget you. The money never will.\"",
+        "Answers": [
+          "Michael De Santa — GTA V",
+          "Tommy Vercetti — GTA Vice City",
+          "Franklin Clinton — GTA V",
+          "Lamar Davis — GTA V"
+        ],
+        "CorrectAnswer": 2
+      },
+      {
+        "Statement": "\"Chaos is my love language.\"",
+        "Answers": [
+          "Trevor Philips — GTA V",
+          "Handsome Jack — Borderlands",
+          "Niko Bellic — GTA IV",
+          "Pagan Min — Far Cry 4"
+        ],
+        "CorrectAnswer": 1
+      },
+      {
+        "Statement": "\"I'm not trapped here with dragons. They're trapped here with me.\"",
+        "Answers": [
+          "Dragonborn — Skyrim",
+          "Geralt — The Witcher",
+          "Kratos — God of War",
+          "Dante — Devil May Cry"
+        ],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "\"Building? Fighting? Talking to wolves? Yeah, it's a normal day.\"",
+        "Answers": [
+          "Link — Zelda",
+          "Aloy — Horizon Zero Dawn",
+          "Lara Croft — Tomb Raider",
+          "Nathan Drake — Uncharted"
+        ],
+        "CorrectAnswer": 1
+      },
+      {
+        "Statement": "\"Campers? Seriously? Fight me like a real player.\"",
+        "Answers": [
+          "Ghost — Call of Duty",
+          "Soap — Call of Duty",
+          "Every COD player ever",
+          "Captain Price — Call of Duty"
+        ],
+        "CorrectAnswer": 2
+      },
+      {
+        "Statement": "\"Truth is an illusion. Freedom is the only rule.\"",
+        "Answers": [
+          "Ezio Auditore — Assassin's Creed",
+          "Altair — Assassin's Creed",
+          "Bayek — Assassin's Creed",
+          "Connor — Assassin's Creed"
+        ],
+        "CorrectAnswer": 0
+      },
+      {
+        "Statement": "\"War stays the same — only the survivors change.\"",
+        "Answers": [
+          "Vault Dweller — Fallout",
+          "NCR Veteran — Fallout: New Vegas",
+          "Sole Survivor — Fallout 4",
+          "Courier — Fallout: New Vegas"
+        ],
+        "CorrectAnswer": 0
+      }
+    ]
+  }
+]
